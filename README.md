@@ -15,6 +15,12 @@ low-motion sections, and uploading processed copies.
 
 <img src="resources/overlay.png" alt="16x speed indicator used on sped-up sections" width="100">
 
+The following example from [the original development discussion](https://github.com/AccelerationConsortium/ac-dev-lab/issues/223#issuecomment-2881981804)
+shows edited footage with the 16× overlay. The author notes that the overlay
+flickers and motion sensitivity may need tuning:
+
+https://github.com/user-attachments/assets/06cb2b35-ec54-48c8-ae60-cf6dd2f6cc4d
+
 The stages coordinate through `progress.json` and a file lock. The intended
 state sequence is `downloading` → `downloaded` → `processing` → `processed`
 → `uploading` → `uploaded`.
